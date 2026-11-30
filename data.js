@@ -272,7 +272,7 @@ const TRIP_DATA = {
         { label: "Hotel confirmation", value: "93058402517" },
         { label: "Trip ID", value: "1016065470" }
       ],
-      note: "First night of the Japan leg — no stopover hotel near Narita; the family pushes straight through. Landing at NRT 3:05 PM, then ~3–4 hrs by train up to Karuizawa. The hotel manager has confirmed private transport will meet the family at the train station around 9 PM (the arrival time we gave them). Keep the hotel posted if the ETA changes."
+      note: "First night of the Japan leg — no stopover hotel near Narita; the family pushes straight through. Landing at NRT 3:05 PM, then Narita Express (N'EX) to Tokyo Station and the Shinkansen on to Karuizawa Station. The hotel manager has confirmed private transport will meet the family at Karuizawa Station around 9 PM (the arrival time we gave them). Keep the hotel posted if the ETA changes."
     },
     {
       id: "yokohama-hotel",
@@ -356,9 +356,13 @@ const TRIP_DATA = {
       title: "Land at Narita, 3:05 PM — New Year's Eve!",
       blurb: "Grab bags, clear immigration, and head straight for the train — no Narita-area hotel, we're pushing through to Karuizawa tonight." },
 
+    { phase: "karuizawa", date: "Thu, Dec 31", emoji: "🚄", type: "moment",
+      title: "Narita Express → Tokyo Station → Shinkansen",
+      blurb: "N'EX from Narita Airport to Tokyo Station, then the Shinkansen to Karuizawa Station. Reserve seats in advance — it's New Year's Eve and trains fill up." },
+
     { phase: "karuizawa", date: "Thu, Dec 31", emoji: "🚆", type: "moment",
-      title: "Arrive at the train station ~9 PM — private pickup",
-      blurb: "The hotel is sending private transport to meet the family at the station around 9 PM. Let them know if the arrival time shifts." },
+      title: "Arrive at Karuizawa Station ~9 PM — private pickup",
+      blurb: "The hotel is sending private transport to meet the family at Karuizawa Station around 9 PM. Let them know if the arrival time shifts." },
 
     { phase: "karuizawa", date: "Thu, Dec 31", emoji: "⛄", type: "hotel-in", ref: "karuizawa-hotel",
       title: "Check in: ANA Holiday Inn Resort Karuizawa",
@@ -455,13 +459,13 @@ const TRIP_DATA = {
       done: false,
       priority: "high",
       title: "Cancel the Chiba (Narita-area) hotel",
-      detail: "No longer needed — the family is going straight from Narita to Karuizawa on Dec 31 and the IHG resort has confirmed a private pickup at the train station around 9 PM. Cancel the Chiba booking before its free-cancellation cutoff and save the cancellation confirmation."
+      detail: "No longer needed — the family is going straight from Narita to Karuizawa on Dec 31 and the IHG resort has confirmed a private pickup at Karuizawa Station around 9 PM. Cancel the Chiba booking before its free-cancellation cutoff and save the cancellation confirmation."
     },
     {
       done: false,
       priority: "medium",
       title: "Confirm Karuizawa pickup details with the hotel",
-      detail: "Manager confirmed private transport at the train station ~9 PM on Dec 31. Confirm the exact station name and meeting spot, get a contact number, and update them if the arrival time changes (late flight, immigration, train connections)."
+      detail: "Manager confirmed private transport at Karuizawa Station ~9 PM on Dec 31. Confirm the exact meeting spot at Karuizawa Station, get a contact number, and update them if the arrival time changes (late flight, immigration, train connections)."
     },
     {
       done: false,
