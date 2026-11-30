@@ -456,7 +456,7 @@ const TRIP_DATA = {
       detail: "Superseded booking: conf 2425769260 / Trip ID 1015472871 (Jan 7–14). The new Dusit stay is 2508069188. Make sure the old one is cancelled to avoid a double charge. (New booking has free cancellation until Dec 25, 2026, 6 PM property time.)"
     },
     {
-      done: false,
+      done: true,
       priority: "high",
       title: "Cancel the Chiba (Narita-area) hotel",
       detail: "No longer needed — the family is going straight from Narita to Karuizawa on Dec 31 and the IHG resort has confirmed a private pickup at Karuizawa Station around 9 PM. Cancel the Chiba booking before its free-cancellation cutoff and save the cancellation confirmation."
