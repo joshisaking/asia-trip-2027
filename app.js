@@ -25,6 +25,7 @@
 
   const flightById = (id) => D.flights.find((f) => f.id === id);
   const hotelById = (id) => D.hotels.find((h) => h.id === id);
+  const nightsLabel = (n) => `${n} night${n === 1 ? "" : "s"}`;
 
   const copyChip = (label, value) =>
     `<button class="copy" type="button" data-value="${esc(value)}" title="Tap to copy">
@@ -41,6 +42,9 @@
     /TBD/i.test(address)
       ? ""
       : `<a class="map-link" href="https://maps.google.com/?q=${encodeURIComponent(address)}" target="_blank" rel="noopener">📍 Open in Google Maps</a>`;
+
+  const phoneLink = (phone) =>
+    phone ? `<a class="phone-link" href="tel:${esc(phone.tel)}">📞 ${esc(phone.display)}</a>` : "";
 
   /* ---------------- theme ---------------- */
   function initTheme() {
@@ -303,8 +307,9 @@
       <div class="event-details">
         <div class="fact-rows">
           <div class="fact"><span class="fl">Check-in</span><span><b>${esc(h.checkIn.date)}</b> · ${esc(h.checkIn.time)}</span></div>
-          <div class="fact"><span class="fl">Stay</span><span>${h.nights} nights · ${esc(h.room)}</span></div>
+          <div class="fact"><span class="fl">Stay</span><span>${nightsLabel(h.nights)} · ${esc(h.room)}</span></div>
           <div class="fact"><span class="fl">Address</span><span>${esc(h.address)}</span></div>
+          ${h.phone ? `<div class="fact"><span class="fl">Phone</span><span>${phoneLink(h.phone)}</span></div>` : ""}
         </div>
         ${codeChips(h.codes)}
         ${mapsLink(h.address)}
@@ -420,7 +425,7 @@
           <div class="tcard-emoji">${h.emoji}</div>
           <div>
             <h3 class="tcard-title">${esc(h.name)}</h3>
-            <p class="tcard-sub">${esc(h.brand ? h.brand + " · " : "")}${h.nights} nights · ${esc(h.guests)}</p>
+            <p class="tcard-sub">${esc(h.brand ? h.brand + " · " : "")}${nightsLabel(h.nights)} · ${esc(h.guests)}</p>
           </div>
           ${badge(h.status)}
         </div>
@@ -431,6 +436,7 @@
           ${h.price ? `<div class="fact"><span class="fl">Price</span><span>${esc(h.price)}</span></div>` : ""}
           ${h.cancellation ? `<div class="fact"><span class="fl">Cancel by</span><span>${esc(h.cancellation)}</span></div>` : ""}
           <div class="fact"><span class="fl">Address</span><span>${esc(h.address)}</span></div>
+          ${h.phone ? `<div class="fact"><span class="fl">Phone</span><span>${phoneLink(h.phone)}</span></div>` : ""}
         </div>
         ${codeChips(h.codes)}
         ${mapsLink(h.address)}
@@ -472,7 +478,8 @@
       { kind: "flight", id: "jpn-ceb" },
       { kind: "hotel", id: "cebu-hotel" },
       { kind: "flight", id: "ceb-jpn" },
-      { kind: "hotel", id: "japan-final" },
+      { kind: "hotel", id: "kyoto-hotel" },
+      { kind: "hotel", id: "haneda-hotel" },
       { kind: "flight", id: "hnd-atl" },
     ];
 
@@ -494,14 +501,16 @@
         const h = hotelById(o.id);
         const hChips = [
           ...h.codes.map((c) => copyChip(c.label, c.value)),
+          ...(h.phone ? [copyChip("Phone", h.phone.display)] : []),
           ...(/TBD/i.test(h.address) ? [] : [copyChip("Address", h.address)]),
         ];
         return `
         <div class="qr-group reveal">
           <div class="qr-head"><h3 class="qr-title">${h.emoji} ${esc(h.name)}</h3>${badge(h.status)}</div>
-          <p class="qr-sub">${esc(h.checkIn.date)} → ${esc(h.checkOut.date)} · ${h.nights} nights</p>
+          <p class="qr-sub">${esc(h.checkIn.date)} → ${esc(h.checkOut.date)} · ${nightsLabel(h.nights)}</p>
           ${hChips.length ? `<div class="codes">${hChips.join("")}</div>` : `<p class="qr-sub">Nothing to copy yet — this stay still needs booking.</p>`}
           ${mapsLink(h.address)}
+          ${phoneLink(h.phone)}
         </div>`;
       })
       .join("");
@@ -512,6 +521,7 @@
       <div class="know reveal">
         <h3>${k.emoji} ${esc(k.title)}</h3>
         <p>${esc(k.detail)}</p>
+        ${(k.phones || []).map((ph) => `<a class="phone-link" href="tel:${esc(ph.tel)}">📞 ${esc(ph.label)}: ${esc(ph.display)}</a>`).join("")}
       </div>`
       )
       .join("");
