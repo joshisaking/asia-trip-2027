@@ -272,7 +272,7 @@ const TRIP_DATA = {
         { label: "Hotel confirmation", value: "93058402517" },
         { label: "Trip ID", value: "1016065470" }
       ],
-      note: "New Year's Eve + New Year's Day here. Landing at NRT 3:05 PM — the trek up to Kitakaruizawa is ~3–4 hrs (train + bus/taxi, or rental car), so expect an evening arrival."
+      note: "First night of the Japan leg — no stopover hotel near Narita; the family pushes straight through. Landing at NRT 3:05 PM, then ~3–4 hrs by train up to Karuizawa. The hotel manager has confirmed private transport will meet the family at the train station around 9 PM (the arrival time we gave them). Keep the hotel posted if the ETA changes."
     },
     {
       id: "yokohama-hotel",
@@ -354,11 +354,15 @@ const TRIP_DATA = {
 
     { phase: "karuizawa", date: "Thu, Dec 31", emoji: "🛬", type: "moment",
       title: "Land at Narita, 3:05 PM — New Year's Eve!",
-      blurb: "Grab bags, clear immigration, and start the ~3–4 hr journey to the mountains (shinkansen + bus/taxi, or rental car)." },
+      blurb: "Grab bags, clear immigration, and head straight for the train — no Narita-area hotel, we're pushing through to Karuizawa tonight." },
+
+    { phase: "karuizawa", date: "Thu, Dec 31", emoji: "🚆", type: "moment",
+      title: "Arrive at the train station ~9 PM — private pickup",
+      blurb: "The hotel is sending private transport to meet the family at the station around 9 PM. Let them know if the arrival time shifts." },
 
     { phase: "karuizawa", date: "Thu, Dec 31", emoji: "⛄", type: "hotel-in", ref: "karuizawa-hotel",
       title: "Check in: ANA Holiday Inn Resort Karuizawa",
-      blurb: "Home for the next 4 nights. Ring in 2027 with temple bells in the snow." },
+      blurb: "First night of the Japan leg and home for the next 4 nights. Ring in 2027 with temple bells in the snow." },
 
     { phase: "karuizawa", date: "Fri, Jan 1", emoji: "🎍", type: "moment",
       title: "New Year's Day in Japan",
@@ -446,6 +450,18 @@ const TRIP_DATA = {
       priority: "high",
       title: "Verify the OLD Cebu booking is cancelled",
       detail: "Superseded booking: conf 2425769260 / Trip ID 1015472871 (Jan 7–14). The new Dusit stay is 2508069188. Make sure the old one is cancelled to avoid a double charge. (New booking has free cancellation until Dec 25, 2026, 6 PM property time.)"
+    },
+    {
+      done: false,
+      priority: "high",
+      title: "Cancel the Chiba (Narita-area) hotel",
+      detail: "No longer needed — the family is going straight from Narita to Karuizawa on Dec 31 and the IHG resort has confirmed a private pickup at the train station around 9 PM. Cancel the Chiba booking before its free-cancellation cutoff and save the cancellation confirmation."
+    },
+    {
+      done: false,
+      priority: "medium",
+      title: "Confirm Karuizawa pickup details with the hotel",
+      detail: "Manager confirmed private transport at the train station ~9 PM on Dec 31. Confirm the exact station name and meeting spot, get a contact number, and update them if the arrival time changes (late flight, immigration, train connections)."
     },
     {
       done: false,
