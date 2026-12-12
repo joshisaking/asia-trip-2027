@@ -177,11 +177,11 @@ const TRIP_DATA = {
           passengers: ["Christina King", "Leila King"],
           codes: [
             { label: "Alaska confirmation", value: "NQHBRY" },
-            { label: "Confirmation code",   value: "AAN6Q9" },
+            { label: "Confirmation code",   value: "AAN9Q9" },
             { label: "E-ticket · Christina", value: "0272137089357" },
             { label: "E-ticket · Leila",     value: "0272137089358" }
           ],
-          note: "Double-check these codes with Alaska before the trip (see To-Do)."
+          note: "Alaska confirmation AAN9Q9 verified against Alaska's schedule-change email (JL67, Dec 30)."
         }
       ]
     },
@@ -544,10 +544,10 @@ const TRIP_DATA = {
       detail: "Manager confirmed private transport at Karuizawa Station ~9 PM on Dec 31. Confirm the exact meeting spot at Karuizawa Station, get a contact number, and update them if the arrival time changes (late flight, immigration, train connections)."
     },
     {
-      done: false,
+      done: true,
       priority: "medium",
       title: "Confirm Alaska codes for Christina & Leila (SEA→NRT)",
-      detail: "Confirmed via Alaska confirmation email: NQHBRY / AAN6Q9, e-tickets 0272137089357 & 0272137089358, both ticketed on JL67, Dec 30, Premium Economy."
+      detail: "Verified from Alaska's schedule-change email: confirmation AAN9Q9 (the earlier AAN6Q9 was a typo) on JL67, Dec 30. NQHBRY also on file. E-tickets 0272137089357 & 0272137089358, both ticketed on JL67, Dec 30, Premium Economy."
     }
   ],
 
