@@ -168,11 +168,11 @@ const TRIP_DATA = {
           passengers: ["Christina King", "Leila King"],
           codes: [
             { label: "Alaska confirmation", value: "NQHBRY" },
-            { label: "Confirmation code",   value: "AAN6Q9" },
+            { label: "Confirmation code",   value: "AAN9Q9" },
             { label: "E-ticket · Christina", value: "0272137089357" },
             { label: "E-ticket · Leila",     value: "0272137089358" }
           ],
-          note: "Double-check these codes with Alaska before the trip (see To-Do)."
+          note: "Alaska confirmation AAN9Q9 verified against Alaska's schedule-change email (JL67, Dec 30)."
         }
       ]
     },
@@ -448,10 +448,10 @@ const TRIP_DATA = {
       detail: "Superseded booking: conf 2425769260 / Trip ID 1015472871 (Jan 7–14). The new Dusit stay is 2508069188. Make sure the old one is cancelled to avoid a double charge. (New booking has free cancellation until Dec 25, 2026, 6 PM property time.)"
     },
     {
-      done: false,
+      done: true,
       priority: "medium",
       title: "Confirm Alaska codes for Christina & Leila (SEA→NRT)",
-      detail: "Codes on file: NQHBRY / AAN6Q9, e-tickets 0272137089357 & 0272137089358. Double-check with Alaska that both passengers are ticketed on JL67, Dec 30."
+      detail: "Verified from Alaska's schedule-change email: confirmation AAN9Q9 on JL67, Dec 30 (the earlier AAN6Q9 was a typo). E-tickets on file: 0272137089357 & 0272137089358."
     }
   ],
 
