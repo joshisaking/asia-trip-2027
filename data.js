@@ -192,30 +192,24 @@ const TRIP_DATA = {
       from: { code: "NRT", city: "Tokyo Narita" },
       to:   { code: "CEB", city: "Cebu" },
       airline: "Philippine Airlines",
-      flightNo: "PR429 / PR2845",
-      cabin: "Economy",
-      depart: { date: "Fri, Jan 8, 2027", time: "9:35 PM", tz: "Japan" },
-      arrive: { date: "Sat, Jan 9, 2027", time: "6:25 AM", tz: "Philippines" },
-      duration: "9h 50m total (6h 50m flying) · 1 connection",
-      note: "One-stop via Manila (MNL), NOT nonstop: PR429 NRT→MNL 9:35 PM–2:00 AM, then a 3-hour layover, then PR2845 MNL→CEB 5:00 AM–6:25 AM. Booked via Atmos Rewards, split across two separate reservations to use each parent's Global Companion Award. Yokohama checkout is Jan 8, so head straight to Narita.",
+      flightNo: "PR433",
+      cabin: "Economy (Value fare)",
+      depart: { date: "Fri, Jan 8, 2027", time: "2:45 PM", tz: "Japan" },
+      arrive: { date: "Fri, Jan 8, 2027", time: "7:25 PM", tz: "Philippines" },
+      duration: "5h 40m · nonstop",
+      price: "¥256,120 total for 4 (incl. taxes) · paid with Amex",
+      note: "Yokohama checkout is the same morning — allow ~2 hrs to reach Narita and aim to arrive by ~12:45 PM.",
       reservations: [
         {
-          via: "Alaska Airlines (Atmos Rewards) — Joshua's account",
-          passengers: ["Joshua King", "Lucas King"],
+          via: "Philippine Airlines (booked direct)",
+          passengers: ["Joshua King", "Christina King", "Lucas King", "Leila King"],
           codes: [
-            { label: "Alaska confirmation", value: "GCQIGQ" },
-            { label: "Philippine Airlines confirmation", value: "CNZV7C" }
-          ],
-          note: "25,000 Atmos points redeemed (Joshua) + Global Companion Award applied to Lucas (code GLCOMP25KSRMR164216). $92.00 in taxes/fees charged."
-        },
-        {
-          via: "Alaska Airlines (Atmos Rewards) — Christina's account",
-          passengers: ["Christina King", "Leila King"],
-          codes: [
-            { label: "Alaska confirmation", value: "SNLNQQ" },
-            { label: "Philippine Airlines confirmation", value: "CO3R6W" }
-          ],
-          note: "25,000 Atmos points redeemed (Christina) + Global Companion Award applied to Leila (code GLCOMP25KQRXD080022). $92.00 in taxes/fees charged."
+            { label: "Booking reference", value: "YUDQ64" },
+            { label: "E-ticket · Joshua",    value: "0792547389170" },
+            { label: "E-ticket · Christina", value: "0792547389169" },
+            { label: "E-ticket · Lucas",     value: "0792547389172" },
+            { label: "E-ticket · Leila",     value: "0792547389171" }
+          ]
         }
       ]
     },
@@ -454,15 +448,15 @@ const TRIP_DATA = {
 
     { phase: "cebu", date: "Fri, Jan 8", emoji: "🧳", type: "hotel-out", ref: "yokohama-hotel",
       title: "Check out of Yokohama",
-      blurb: "Trade winter coats for swimsuits — travel day to the Philippines." },
+      blurb: "Trade winter coats for swimsuits — head for Narita by ~10:30 AM for the 2:45 PM flight." },
 
     { phase: "cebu", date: "Fri, Jan 8", emoji: "✈️", type: "flight", ref: "jpn-ceb",
-      title: "Fly Narita → Cebu (via Manila)",
-      blurb: "Booked! PR429 + PR2845 via Philippine Airlines, one stop in Manila with a 3-hour layover. Depart 9:35 PM Jan 8, land in Cebu 6:25 AM Jan 9." },
+      title: "Fly Tokyo Narita → Cebu",
+      blurb: "PR433, nonstop. Wheels up 2:45 PM, land 7:25 PM. Beach week starts tonight." },
 
     { phase: "cebu", date: "Fri, Jan 8", emoji: "🏝️", type: "hotel-in", ref: "cebu-hotel",
       title: "Check in: Dusit Thani Mactan Cebu",
-      blurb: "6 nights of sea-view island time. 85°F and sunny, probably. Heads up: the flight doesn't land until 6:25 AM Sat Jan 9 — confirm the late arrival with the hotel (see To-Do)." },
+      blurb: "6 nights of sea-view island time. 85°F and sunny, probably." },
 
     { phase: "finaljapan", date: "Thu, Jan 14", emoji: "🧳", type: "hotel-out", ref: "cebu-hotel",
       title: "Check out of Cebu (12 PM)",
@@ -505,19 +499,25 @@ const TRIP_DATA = {
       done: true,
       priority: "high",
       title: "Book flight: Japan → Cebu (Fri, Jan 8)",
-      detail: "Booked — but NOT nonstop and NOT landing Jan 8: PR429 NRT→MNL (9:35 PM–2:00 AM), a 3-hour Manila layover, then PR2845 MNL→CEB (5:00 AM–6:25 AM), landing Sat Jan 9. Booked as two separate reservations so each parent's Atmos account could apply its own 25K Global Companion Award: Joshua's account covered Joshua + Lucas (Alaska conf GCQIGQ / PA conf CNZV7C), Christina's covered herself + Leila (Alaska conf SNLNQQ / PA conf CO3R6W) — 50K Atmos + both companion certs used, $92 taxes/fees per reservation. IMPORTANT: the Dusit Thani check-in on file is Jan 8, 3:00 PM, but you won't land in Cebu until 6:25 AM Jan 9 — call the hotel to confirm the late arrival is fine and you're not charged a no-show for the night of the 8th."
+      detail: "Booked direct with Philippine Airlines: PR433 nonstop, NRT 2:45 PM → CEB 7:25 PM, all 4 passengers, ref YUDQ64. Replaces the earlier award tickets via Manila."
+    },
+    {
+      done: false,
+      priority: "high",
+      title: "Cancel the old Jan 8 award tickets (via Manila)",
+      detail: "Replaced by PR433. Joshua + Lucas: Alaska GCQIGQ / Philippine Airlines CNZV7C. Christina + Leila: Alaska SNLNQQ / Philippine Airlines CO3R6W. When cancelling, check that the 50K Atmos points, both Global Companion Awards and the taxes/fees ($92 per reservation) come back. Mark done once both show cancelled."
     },
     {
       done: true,
       priority: "high",
       title: "Book flight: Cebu → Japan (Thu, Jan 14)",
-      detail: "Booked via Bilt (PR410, Philippine Airlines, nonstop CEB→KIX, 8:25 AM–1:35 PM, conf CH4YSU, 74,208 points, $0 billed) — went a different route than the Atmos + Global Companion Award strategy used for the outbound Cebu flight. Lands at Osaka (KIX), not Tokyo — factor that into the Jan 14–17 lodging pick."
+      detail: "Booked via Bilt (PR410, Philippine Airlines, nonstop CEB→KIX, 8:25 AM–1:35 PM, conf CH4YSU, 74,208 points, $0 billed) — booked with Bilt points rather than Atmos. Lands at Osaka (KIX), not Tokyo — factor that into the Jan 14–17 lodging pick."
     },
     {
       done: true,
       priority: "medium",
       title: "Bilt → Atmos point transfers — no longer needed",
-      detail: "Both Asia flights are booked. NRT→CEB used 50K in native Atmos points (25K per parent's account) plus both parents' Global Companion Awards; CEB→KIX was booked separately with Bilt points. No Bilt→Atmos transfer was needed after all — Bilt points and the full 100K Chase UR bonus remain free for future travel."
+      detail: "Both Asia flights are booked. NRT→CEB is a paid Philippine Airlines fare; CEB→KIX was booked with Bilt points. No Bilt→Atmos transfer was needed after all — Bilt points and the full 100K Chase UR bonus remain free for future travel."
     },
     {
       done: true,
@@ -560,7 +560,7 @@ const TRIP_DATA = {
         { label: "US / toll-free", display: "1-866-331-0773", tel: "+18663310773" },
         { label: "International", display: "+1-206-274-6380", tel: "+12062746380" }
       ] },
-    { emoji: "💳", title: "Asia flights: award strategy", detail: "Both Asia flights are booked. NRT→CEB (Jan 8–9, via Manila): 50K Atmos points across Joshua's and Christina's accounts, plus both parents' 25K Global Companion Awards applied to Lucas and Leila. CEB→KIX (Jan 14): booked with Bilt points instead (PR410). ATL→SEA was booked with cash on Delta (DL714), kept off Atmos as planned." },
+    { emoji: "💳", title: "Asia flights: how they're booked", detail: "NRT→CEB (Jan 8): paid fare direct with Philippine Airlines (PR433). CEB→KIX (Jan 14): Bilt points (PR410). ATL→SEA: cash on Delta (DL714). The earlier Atmos award tickets via Manila still need cancelling (see To-Do)." },
     { emoji: "🕐", title: "Time zones", detail: "Japan is 14 hrs ahead of Atlanta (UTC+9 vs UTC−5). Cebu is 13 hrs ahead (UTC+8) — 1 hr behind Japan." },
     { emoji: "💴", title: "Money", detail: "Japan: yen (¥) — cash still matters at small spots. Philippines: peso (₱). Cards fine at the resort." },
     { emoji: "🔌", title: "Plugs & power", detail: "Japan: Type A (US-style 2-prong), 100V — US plugs fit. Philippines: 220V, Type A/B/C — check chargers for '100–240V'." },
