@@ -2,7 +2,7 @@
    Strategy: network-first for our own files (so updates show up when online),
    falling back to cache when offline. Google Fonts are cached cache-first. */
 
-const CACHE = "asia-trip-v3";
+const CACHE = "asia-trip-v4";
 const ASSETS = [
   "./",
   "./index.html",
