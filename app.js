@@ -392,6 +392,7 @@
           <div class="fact"><span class="fl">Arrives</span><span><b>${esc(f.arrive.date)}</b> · ${esc(f.arrive.time)} · ${esc(f.arrive.tz)}</span></div>
           <div class="fact"><span class="fl">Duration</span><span>${esc(f.duration)}</span></div>
           ${f.cabin !== "—" ? `<div class="fact"><span class="fl">Cabin</span><span>${esc(f.cabin)}</span></div>` : ""}
+          ${f.price ? `<div class="fact"><span class="fl">Price</span><span>${esc(f.price)}</span></div>` : ""}
         </div>
         ${f.reservations
           .map(
