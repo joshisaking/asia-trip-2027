@@ -198,7 +198,7 @@ const TRIP_DATA = {
       arrive: { date: "Fri, Jan 8, 2027", time: "7:25 PM", tz: "Philippines" },
       duration: "5h 40m · nonstop",
       price: "¥256,120 total for 4 (incl. taxes) · paid with Amex",
-      note: "Yokohama checkout is the same morning — allow ~2 hrs to reach Narita and aim to arrive by ~12:45 PM.",
+      note: "Jan 8: aim to leave the Hyatt around 9:40 AM JST. Confirmed N’EX 19 (ref E93921): Yokohama 10:28 AM → Narita Airport Terminal 2/3 11:53 AM JST. PR433 departs Terminal 2 at 2:45 PM, leaving 2h 52m before the flight.",
       reservations: [
         {
           via: "Philippine Airlines (booked direct)",
@@ -448,11 +448,15 @@ const TRIP_DATA = {
 
     { phase: "cebu", date: "Fri, Jan 8", emoji: "🧳", type: "hotel-out", ref: "yokohama-hotel",
       title: "Check out of Yokohama",
-      blurb: "Trade winter coats for swimsuits — head for Narita by ~10:30 AM for the 2:45 PM flight." },
+      blurb: "Aim to leave the Hyatt around 9:40 AM JST for Yokohama Station. Allow time to reach the platform and board the 10:28 AM train." },
+
+    { phase: "cebu", date: "Fri, Jan 8", emoji: "🚄", type: "moment",
+      title: "Narita Express #19 — confirmed",
+      blurb: "Yokohama 10:28 AM → Narita Airport Terminal 2/3 11:53 AM JST. JR East ref E93921, two adults + two children. Collect physical tickets before departure. The former 5:28 PM train was canceled." },
 
     { phase: "cebu", date: "Fri, Jan 8", emoji: "✈️", type: "flight", ref: "jpn-ceb",
       title: "Fly Tokyo Narita → Cebu",
-      blurb: "PR433, nonstop. Wheels up 2:45 PM, land 7:25 PM. Beach week starts tonight." },
+      blurb: "PR433, nonstop for all four (ref YUDQ64). Depart Narita Terminal 2 at 2:45 PM JST; arrive Cebu at 7:25 PM PHT. Beach week starts tonight." },
 
     { phase: "cebu", date: "Fri, Jan 8", emoji: "🏝️", type: "hotel-in", ref: "cebu-hotel",
       title: "Check in: Dusit Thani Mactan Cebu",
@@ -502,10 +506,22 @@ const TRIP_DATA = {
       detail: "Booked direct with Philippine Airlines: PR433 nonstop, NRT 2:45 PM → CEB 7:25 PM, all 4 passengers, ref YUDQ64. Replaces the earlier award tickets via Manila."
     },
     {
-      done: false,
+      done: true,
       priority: "high",
       title: "Cancel the old Jan 8 award tickets (via Manila)",
-      detail: "Replaced by PR433. Joshua + Lucas: Alaska GCQIGQ / Philippine Airlines CNZV7C. Christina + Leila: Alaska SNLNQQ / Philippine Airlines CO3R6W. When cancelling, check that the 50K Atmos points, both Global Companion Awards and the taxes/fees ($92 per reservation) come back. Mark done once both show cancelled."
+      detail: "Joshua confirmed both Alaska award reservations canceled on Dec 22: GCQIGQ and SNLNQQ. Replaced by nonstop PR433."
+    },
+    {
+      done: true,
+      priority: "high",
+      title: "Change the Jan 8 Yokohama → Narita train",
+      detail: "Booked N’EX 19 for four, ref E93921 (10:28 AM–11:53 AM JST). Joshua canceled the previous evening train E00269; JR East active reservations were verified."
+    },
+    {
+      done: false,
+      priority: "medium",
+      title: "Verify refunds from the canceled award flights and train",
+      detail: "Check that 50K Atmos points, both Global Companion Awards and $184 total taxes/fees ($92 per reservation) return. Joshua’s $92 / 25K-point cancellation confirmation was received; actual redeposits and Christina’s refund remain to verify. Also verify the ¥13,420 refund for the former evening N’EX booking."
     },
     {
       done: true,
@@ -560,7 +576,7 @@ const TRIP_DATA = {
         { label: "US / toll-free", display: "1-866-331-0773", tel: "+18663310773" },
         { label: "International", display: "+1-206-274-6380", tel: "+12062746380" }
       ] },
-    { emoji: "💳", title: "Asia flights: how they're booked", detail: "NRT→CEB (Jan 8): paid fare direct with Philippine Airlines (PR433). CEB→KIX (Jan 14): Bilt points (PR410). ATL→SEA: cash on Delta (DL714). The earlier Atmos award tickets via Manila still need cancelling (see To-Do)." },
+    { emoji: "💳", title: "Asia flights: how they're booked", detail: "NRT→CEB (Jan 8): paid fare direct with Philippine Airlines (PR433). CEB→KIX (Jan 14): Bilt points (PR410). ATL→SEA: cash on Delta (DL714). The earlier Atmos award tickets via Manila were canceled Dec 22; refund and companion award redeposit verification remains (see To-Do)." },
     { emoji: "🕐", title: "Time zones", detail: "Japan is 14 hrs ahead of Atlanta (UTC+9 vs UTC−5). Cebu is 13 hrs ahead (UTC+8) — 1 hr behind Japan." },
     { emoji: "💴", title: "Money", detail: "Japan: yen (¥) — cash still matters at small spots. Philippines: peso (₱). Cards fine at the resort." },
     { emoji: "🔌", title: "Plugs & power", detail: "Japan: Type A (US-style 2-prong), 100V — US plugs fit. Philippines: 220V, Type A/B/C — check chargers for '100–240V'." },
