@@ -475,6 +475,18 @@ const TRIP_DATA = {
       blurb: "2 nights in Kyoto to close out the trip — culture, food, and a slower pace before heading home." },
 
     { phase: "finaljapan", date: "Fri, Jan 15 (flexible)", emoji: "⌚", type: "moment",
+      title: "Optional watch shopping: KUOE KYOTO Sanjo",
+      blurb: "Central Kyoto watch-shopping cluster — choose one or more boutiques, not a fixed schedule. Vintage-inspired compact field/dress watches, including Royal Smith 90-006 gold case/ivory dial and Old Smith. Try case, dial and strap combinations; ask about engraving and fees. Sanjo store: 2F CARO MASUNE, 55 Benkei, Nakagyo-ku; 11 AM–5:30 PM, closed Thursdays (so Jan 15 is better than Jan 14). Rough research budget $425–$1,150 for core pieces, not verified in-store pricing. No reservation required; stock varies." },
+
+    { phase: "finaljapan", date: "Fri, Jan 15 (flexible)", emoji: "⌚", type: "moment",
+      title: "Optional watch shopping: KNIS KYOTO",
+      blurb: "Distinctive Kyoto-born watchmaking; engraved Daiji (Kanji) numerals, traditional Seigaiha/Asanoha patterns, meteorite and aventurine dials. Look for KOKU Traditional Edition 37mm automatic, Miyota 9039, engraved dial and rice bracelet. Flagship: Gallerie Yamashita Building No. 2, 2F, 533-1 Tenshojimae-cho, Nakagyo-ku; 10 AM–6 PM daily. Rough research budget $320–$920, not a store quote. A short walk from KUOE and Knot; verify stock and store hours before visiting." },
+
+    { phase: "finaljapan", date: "Fri, Jan 15 (flexible)", emoji: "⌚", type: "moment",
+      title: "Optional watch shopping: Maker’s Watch Knot",
+      blurb: "Sanjo gallery focuses on mix-and-match Japanese watches and artisan straps — Kyoto kumihimo silk, leather and other materials. Try configurations and ask about caseback engraving. 23-3 Nakanocho, Sanjo-dori at Tomikoji, Nakagyo-ku; 11 AM–7 PM (staff breaks possible). Rough research budget $150–$250 for simpler watches, $500–$850 for premium automatic models, before strap/customization costs; confirm local prices. Can save Kyoto time by visiting the Yokohama Motomachi gallery instead during the Jan 4–8 stay." },
+
+    { phase: "finaljapan", date: "Fri, Jan 15 (flexible)", emoji: "⌚", type: "moment",
       title: "Optional: Yodobashi Camera Multimedia Kyoto",
       blurb: "Easy indoor stop just north of Kyoto Station, a short walk from Mercure Kyoto Station. Browse Japan-market Seiko (including Seiko 5 and Kanji day-wheel models) and Orient watches on 1F; Lucas and Leila can browse toys and hobbies on 2F with a parent. Restaurants in the complex make this a good dinner or rainy-day option. Standard Friday hours 9:30 AM–10 PM; verify before visiting. Bring original passport if shopping tax-free (refund-based system; store can explain procedure). No reservation needed; specific watch stock is not guaranteed." },
 
