@@ -474,6 +474,10 @@ const TRIP_DATA = {
       title: "Check in: Mercure Kyoto Station",
       blurb: "2 nights in Kyoto to close out the trip — culture, food, and a slower pace before heading home." },
 
+    { phase: "finaljapan", date: "Fri, Jan 15 (flexible)", emoji: "⌚", type: "moment",
+      title: "Optional: Yodobashi Camera Multimedia Kyoto",
+      blurb: "Easy indoor stop just north of Kyoto Station, a short walk from Mercure Kyoto Station. Browse Japan-market Seiko (including Seiko 5 and Kanji day-wheel models) and Orient watches on 1F; Lucas and Leila can browse toys and hobbies on 2F with a parent. Restaurants in the complex make this a good dinner or rainy-day option. Standard Friday hours 9:30 AM–10 PM; verify before visiting. Bring original passport if shopping tax-free (refund-based system; store can explain procedure). No reservation needed; specific watch stock is not guaranteed." },
+
     { phase: "finaljapan", date: "Sat, Jan 16", emoji: "🏨", type: "hotel-in", ref: "haneda-hotel",
       title: "Check in: Hotel JAL City Haneda Tokyo",
       blurb: "Last stop before flying home — right by the airport for an easy Jan 17 departure." },
